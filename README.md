@@ -1,5 +1,6 @@
 # 💫 About Me:
 Fullstack Developer focused on building high-load systems and modern web applications.
+And I genuinely like crabs and find them incredibly interesting :) 🦀
 
 **Core Stack:**
 - **Backend:** Go, PHP (Laravel), Microservices, message brokers (RabbitMQ/Kafka).
