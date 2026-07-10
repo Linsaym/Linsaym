@@ -1,5 +1,5 @@
 # 💫 About Me:
-Fullstack Developer focused on building high-load systems and modern web applications.
+Fullstack Developer focused on building high-load systems and modern web applications.  
 And I genuinely like crabs and find them incredibly interesting :) 🦀
 
 **Core Stack:**
