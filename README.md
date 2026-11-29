@@ -1,6 +1,6 @@
 # 💫 About Me:
 Software Engineer focused on building high-load systems and modern applications.  
-And I genuinely like crabs and find them incredibly interesting :) 🦀
+And I genuinely like crabs and believe they'll soon take over the world — especially now that Codex and Claude are making Rust development much faster. 🦀
 
 **Core Stack:**
 - **Backend:** Go, PHP (Laravel), Microservices, message brokers (RabbitMQ/Kafka).
